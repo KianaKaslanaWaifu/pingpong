@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ping Pong Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Main Menu -->
+        <div id="menu">
+            <h1>Ping Pong</h1>
+            <p>Select Difficulty (First to 5 wins):</p>
+            <div class="buttons">
+                <button onclick="startGame('easy')">Low</button>
+                <button onclick="startGame('medium')">Medium</button>
+                <button onclick="startGame('hard')">High</button>
+            </div>
+        </div>
+        
+        <!-- Game Screen -->
+        <div id="game-ui" class="hidden">
+            <div id="scoreboard">
+                <span id="player-score" class="score-player">0</span> 
+                <span class="score-divider">-</span> 
+                <span id="ai-score" class="score-ai">0</span>
+            </div>
+            <canvas id="gameCanvas" width="800" height="400"></canvas>
+            <p class="controls-hint">Use your Mouse, or W/S/Up/Down arrows to move.</p>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="game-over" class="hidden">
+            <h1 id="winner-text">You Win!</h1>
+            <button onclick="showMenu()">Play Again</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
